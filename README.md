@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [3884-first-matching-character-from-both-ends](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -216,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0802-find-eventual-safe-states) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
