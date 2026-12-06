@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Divide and Conquer
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [0130-surrounded-regions](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0207-course-schedule) |
@@ -220,5 +222,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3884-first-matching-character-from-both-ends) |
+## Backtracking
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
