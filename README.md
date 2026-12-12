@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0222-count-complete-tree-nodes) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1631-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0802-find-eventual-safe-states) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0802-find-eventual-safe-states) |
@@ -181,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1631-path-with-minimum-effort) |
@@ -203,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -259,12 +265,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -299,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
