@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -153,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
@@ -181,12 +185,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
@@ -256,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
+| [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
