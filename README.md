@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
+| [0804-unique-morse-code-words](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0804-unique-morse-code-words) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
+| [0804-unique-morse-code-words](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0804-unique-morse-code-words) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
 | [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
+| [0804-unique-morse-code-words](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0804-unique-morse-code-words) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
