@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0130-surrounded-regions](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0130-surrounded-regions) |
+| [0198-house-robber](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0200-number-of-islands) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0198-house-robber) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
