@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0062-unique-paths) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Sorting
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
@@ -349,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1192-critical-connections-in-a-network) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
