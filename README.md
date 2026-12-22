@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0804-unique-morse-code-words](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0804-unique-morse-code-words) |
 | [0827-making-a-large-island](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0827-making-a-large-island) |
+| [0931-minimum-falling-path-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0827-making-a-large-island) |
+| [0931-minimum-falling-path-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0213-house-robber-ii) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0931-minimum-falling-path-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0931-minimum-falling-path-sum) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/harisabdullh/Leetcode_Sub/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Graph Coloring
