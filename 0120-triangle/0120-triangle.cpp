@@ -12,20 +12,26 @@ int count(vector<vector<int>>& tri,int h, int r, int c,vector<vector<int>>& dp){
 }
     int minimumTotal(vector<vector<int>>& triangle) {
         int h=triangle.size();
-        // return count(triangle,h,0,0);
-
-        //dp solution
+       
         vector<vector<int>>dp=triangle;
         for(int i=0;i<h;i++){
             for(int j=0;j<triangle[i].size();j++){
                 dp[i][j]=INT_MIN;
             }
         }
-        //we have now dp array initilized with -1
-        int x=count (triangle,h,0,0,dp);
-        // for(int i=0;i<triangle[h-1].size();i++){
-        //     cout<<dp[h-1][i]<<" ";
-        // }
+       
+        // return dp[0][0];
+        //writing tabulation
+        for(int i=0;i<h;i++){
+            dp[h-1][i]=triangle[h-1][i];
+        }
+        for(int i=h-2;i>=0;i--){
+            for(int j=0;j<=i;j++){
+                int up=dp[i+1][j];
+                int dg=dp[i+1][j+1];
+                dp[i][j]=triangle[i][j]+min(up,dg);
+            }
+        }
         return dp[0][0];
     }
 };
