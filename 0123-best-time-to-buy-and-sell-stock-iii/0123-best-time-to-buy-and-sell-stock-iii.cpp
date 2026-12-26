@@ -23,7 +23,7 @@ int f(int idx,int n , int buy,vector<int>&prices,vector<vector<vector<int>>>&dp,
 
         int n=prices.size();
         vector<vector<vector<int>>>dp(n+1,vector<vector<int>>(2,vector<int>(3,-1)));
-        // return f(0,n,1,prices,dp,0);
+        return f(0,n,1,prices,dp,0);
         //optimizing to tabulation
         //base cases write
         //pehle do ko n+1 me kiya
