@@ -1,8 +1,10 @@
 class Solution {
 public:
 int f(int idx,int n,int amount,vector<int>&coins,vector<vector<int>>&dp){
-    if(idx==-1){
-        if(amount==0){return 1;}
+    if(idx==0){
+        // we have condition to pick coin 0 any number if times
+        if(amount%coins[0]==0){return 1;}   //dont need to return amount/coins[0] bcoz we are counting num of ways, not num of coins
+        
         else{
             return 0;
         }
