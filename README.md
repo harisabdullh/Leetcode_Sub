@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0322-coin-change) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0721-accounts-merge) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0542-01-matrix) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0126-word-ladder-ii) |
+| [0494-target-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0494-target-sum) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -390,8 +393,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0322-coin-change) |
+| [0494-target-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/harisabdullh/Leetcode_Sub/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
