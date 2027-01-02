@@ -23,11 +23,25 @@ int f(int idx,int n,int amount,vector<int>&coins,vector<vector<int>>&dp){
         //reccursion is working ,now doing DP
         //parameters amoint and idx
         vector<vector<int>>dp(n,vector<int>(amount+1,-1));
-        return f(n-1,n,amount,coins,dp);
+        return f(n-1,n,amount,coins,dp);  //tells how many ways we can have combination of coins(amount) in array of n-1
         //this is also working now doing tabulation
         //first convert dp to 0s
         //base cases
-        // idx==n
+        for(int i=0;i<=amount;i++){
+            if(i%coins[0]==0)dp[0][i]=1;
+        }
+        //now write tabulation
+        for(int idx=1;idx<n;idx++){
+            for(int c=0;c<=amount;c++){
+                long dontpick=dp[idx-1][c];
+                long pick=0;
+                if(coins[idx]<=c){
+                    pick=dp[idx][c-coins[idx]];
+                }
+                dp[idx][c]=pick+dontpick;
+            }
+        }
+        return dp[n-1][amount];
         
     }
 };
